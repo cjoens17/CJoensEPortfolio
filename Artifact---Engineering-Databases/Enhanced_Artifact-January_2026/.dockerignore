@@ -1,0 +1,17 @@
+# Ignore IDE settings
+.idea/
+
+# Ignore Python files
+__pycache__/
+*.pyc
+.env
+
+# Ignore Git
+.git/
+.gitignore
+
+# Instructions
+README.txt
+
+# Connection variables
+.env

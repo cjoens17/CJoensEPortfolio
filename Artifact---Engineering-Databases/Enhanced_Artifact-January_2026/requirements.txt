@@ -1,0 +1,7 @@
+# External packages for import
+dash
+dash-leaflet
+plotly
+pandas
+pymongo[srv]
+python-dotenv
