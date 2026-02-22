@@ -3,7 +3,7 @@ layout: default
 title: Artifact One - Animal Shelter Dashboard
 ---
 <div style="text-align: center;">
-  <img src="./Assets/enhanced_dashboard.jpg" alt="Animal Shelter Outcomes Dashboard" style="width: 800px; height: 600px; border-radius: 50%; object-fit: cover; border: 3px solid #eee; margin-top: 20px;">
+  <img src="./assets/enhanced_dashboard.jpg" alt="Animal Shelter Outcomes Dashboard" style="width: 800px; height: 600px; border-radius: 50%; object-fit: cover; border: 3px solid #eee; margin-top: 20px;">
 </div>
 
 # Artifact One: Animal Shelter Outcomes Dashboard

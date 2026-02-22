@@ -4,7 +4,7 @@ title: Cody Joens ePortfolio
 ---
 
 <div style="text-align: center;">
-  <img src="./Assets/my-photo.jpg" alt="Cody Joens" style="width: 200px; height: 200px; border-radius: 50%; object-fit: cover; border: 3px solid #eee; margin-top: 20px;">
+  <img src="./assets/my-photo.jpg" alt="Cody Joens" style="width: 200px; height: 200px; border-radius: 50%; object-fit: cover; border: 3px solid #eee; margin-top: 20px;">
 </div>
 
 <div style="text-align: center; margin-top: 15px; margin-bottom: 30px;">
