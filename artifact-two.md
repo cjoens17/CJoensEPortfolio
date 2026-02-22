@@ -3,8 +3,8 @@ layout: default
 title: Artifact Two - Item Frequency C++ Program
 ---
 <div style="text-align: center; margin: 20px 0;">
-  <a href="./assets/enhanced_itemtracker.jpg" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/enhanced_itemtracker.jpg" 
+  <a href="/Cody-Joens-ePortfolio/assets/enhanced_itemtracker.jpg" target="_blank" rel="noopener noreferrer">
+    <img src="/Cody-Joens-ePortfolio/assets/enhanced_itemtracker.jpg" 
          alt="Click to view full size" 
          style="width: 100%; max-width: 800px; height: auto; border: 1px solid #ddd; border-radius: 4px;">
   </a>
