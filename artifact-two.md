@@ -3,7 +3,7 @@ layout: default
 title: Artifact Two - Item Frequency C++ Program
 ---
 <div style="text-align: center;">
-  <img src="./assets/enhanced_itemtracker.jpg" alt="Animal Shelter Outcomes Dashboard" style="width: 800px; height: 600px; border-radius: 50%; object-fit: cover; border: 3px solid #eee; margin-top: 20px;">
+  <img src="./Assets/enhanced_itemtracker.jpg" alt="Animal Shelter Outcomes Dashboard" style="width: 800px; height: 600px; border-radius: 50%; object-fit: cover; border: 3px solid #eee; margin-top: 20px;">
 </div>
 
 # Artifact Two: Item Frequency C++ Program
