@@ -2,8 +2,11 @@
 layout: default
 title: Artifact One - Animal Shelter Dashboard
 ---
-<div style="text-align: center;">
-  <img src="./assets/enhanced_dashboard.jpg" alt="Animal Shelter Outcomes Dashboard" style="width: 800px; height: 600px; border-radius: 50%; object-fit: cover; border: 3px solid #eee; margin-top: 20px;">
+<div style="text-align: center; margin: 20px 0;">
+  <img src="./assets/enhanced_dashboard.jpg" 
+       alt="Enhanced Item Tracker Screenshot" 
+       style="width: 100%; max-width: 800px; height: auto; border: 1px solid #ddd; border-radius: 4px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+  <p style="font-style: italic; font-size: 0.9em; color: #666;">Figure 1: Enhanced Animal Shelter Dashboard</p>
 </div>
 
 # Artifact One: Animal Shelter Outcomes Dashboard
