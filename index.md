@@ -9,8 +9,16 @@ title: Cody Joens ePortfolio
 
 <div style="text-align: center; margin-top: 15px; margin-bottom: 30px;">
   <a href="mailto:codyjoens@gmail.com" style="margin: 0 10px;">Email</a> |
-  <a href="https://github.com/cjoens17" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;">GitHub</a> |
-  <a href="https://meritpages.com/CodyJoens" target="_blank" rel="noopener noreferrer" style="margin: 0 10px;">Merit Page</a>
+
+  <a href="https://github.com/cjoens17"
+    target="_blank"
+    rel="noopener noreferrer"
+    style="margin: 0 10px;">GitHub</a> |
+
+  <a href="https://meritpages.com/CodyJoens"
+    target="_blank"
+    rel="noopener noreferrer"
+    style="margin: 0 10px;">Merit Page</a>
 </div>
 
 ---
