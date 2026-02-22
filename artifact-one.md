@@ -18,8 +18,8 @@ Revisiting and modifying this artifact was a very rewarding experience.  I contr
 
 ---
 # Links to files in Repository
-* [Original Artifact One](github.com/cjoens17/Cody-Joens-ePortfolio/Artifact---Engineering-Databases/Original_Artifact-April_2024)
-* [Enhanced Artifact Two](github.com/cjoens17/Cody-Joens-ePortfolio/Artifact---Engineering-Databases/Enhanced_Artifact-January_2026)
+* [Original Artifact One](https://github.com/cjoens17/Cody-Joens-ePortfolio/tree/main/Artifact---Engineering-Databases/Original_Artifact-April_2024)
+* [Enhanced Artifact One](https://github.com/cjoens17/Cody-Joens-ePortfolio/tree/main/Artifact---Engineering-Databases/Enhanced_Artifact-January_2026)
 
 
 ---

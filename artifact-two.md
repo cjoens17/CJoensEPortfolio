@@ -18,8 +18,8 @@ Revisiting and modifying this artifact was a very rewarding experience.  It has 
 
 ---
 # Links to files in Repository
-* [Original Artifact One](github.com/cjoens17/Cody-Joens-ePortfolio/Artifact---Data-Structures-Algorithms/Original_Artifact-February_2024)
-* [Enhanced Artifact Two](github.com/cjoens17/Cody-Joens-ePortfolio/Artifact---Data-Structures-Algorithms/Enhanced_Artifact-January_2026)
+* [Original Artifact Two](https://github.com/cjoens17/Cody-Joens-ePortfolio/tree/main/Artifact---Data-Structures-Algorithms/Original_Artifact-February_2024)
+* [Enhanced Artifact Two](https://github.com/cjoens17/Cody-Joens-ePortfolio/tree/main/Artifact---Data-Structures-Algorithms/Enhanced_Artifact-January_2026 )
 
 ---
 # ePortfolio Navigation
